@@ -26,4 +26,4 @@ Popular video websites can focus on business strategies, industry trends, growth
 Create A Resonating Situation Or Moment
 Create a resonant, relevant situation or moment from which you then have permission to inform the customer more thoroughly.
 Use Language That Speaks To Your Customers, Not You
-The best way to improve your content marketing is to flip this paradigm on its head. Throw away assumptions about what will resonate with your audience. Instead, investigate your customers.
+The best way to improve your content marketing is to flip this paradigm on its head. Throw away assumptions about what will resonate with your audience. Instead, investigate your customers. - YZ

@@ -1,4 +1,4 @@
-Item 3:Core Items:
+Item 3 (Nikhil)-Core Items:
 Integrity: Maintain honesty and clear communication
 Teamwork: Work together to get things done
 Respect - Respect others in the workplace including yourself
@@ -13,6 +13,6 @@ Elon Musk - Elon Musk is a very rich man who has a great presence on social medi
 Jeff Bezos - Jeff Bezos is an extremely rich man and the owner of Amazon. Hopefully if we get Jeff Bezos on the board then we would be able to come to a partnership with Amazon to make delivery on our reality time products more affordable. 
 ![images jpeg-7](https://user-images.githubusercontent.com/115194768/200630822-dd2ff674-d9d9-4836-9c12-1787135169ec.jpg)
 
--NS
+
 
 

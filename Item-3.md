@@ -1,4 +1,4 @@
-# Core Items:
+# Ethics Policy
 This code of ethics applies to all that are employed by RealityTime and is expected to be followed.
 
 Integrity: Integrity is a core belief in RealityTime. Maintain honesty and clear communication. RealityTime should be represented with integrity inside and outside the workplace. All actions must be taken with the idea of not losing trust with customers and each other.

@@ -21,7 +21,7 @@ No matter what job you do, you are what makes RealityTime great. Think about tha
 # Board Wishlist
 ## Bill Gates
 Bill Gates is the Co-founder of Microsoft and the Bill & Melinda Gates Foundation.
-He is an extremely smart and innovative man who will help us improve in the future with his ideas for products and help our image with philanthropy. Hopefully, this will lead to a partnership with Microsoft in the future if we manage to attain Bill Gates on the board.
+He is an extremely smart and innovative man who will help us improve in the future with his ideas for products and help our image with philanthropy. Hopefully, this will lead to a partnership with the Bill & Melinda Gates Foundation in the future if we manage to attain Bill Gates on the board.
 ![Bill-Gates-2011](https://user-images.githubusercontent.com/115194768/200630533-cdcbcad3-96d5-420b-b21b-fd6fa5cb70ef.jpg)
 
 ## Elon Musk
